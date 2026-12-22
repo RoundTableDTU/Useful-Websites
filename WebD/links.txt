@@ -50,3 +50,6 @@ useful website for quickly adding basic css elements to your website.
 
 https://nicepage.com
 Awesome website for templates to html/css
+
+https://bestjson.com/learn/fix-json-parse-errors
+Common JSON Parse Errors and How to Fix Them: a free reference to quotes, commas, escaped strings, and reviewing proposed repairs.
